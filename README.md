@@ -1,12 +1,7 @@
-# Omar Belghith — portfolio site v1
+# Omar Belghith — portfolio
 
-Static HTML/CSS, no build step, no dependencies. Deploys cleanly to
-Vercel (or GitHub Pages / Cloudflare Pages) as-is.
+Static HTML/CSS/JS, no build step, no trackers. Deployed on Vercel from this repo.
 
-Preview locally:
-  cd portfolio-site && python3 -m http.server 8000
-  open http://localhost:8000
-
-Pages: Home, Work, Playbook, Writing, About/CV.
-Status: LOCAL DRAFT. Not deployed. Omar approves copy, CV PDF, domain
-and Vercel project before anything goes live.
+Identity: Hamburg port manifest meets NordWerk industrial — dark ink, signal orange, Elbe teal, Arabic typography accents, trilingual proof.
+Pages: Home (interactive RBAC + eval demo), Work, Playbook, Writing, About/CV.
+Preview: `python3 -m http.server 8000`

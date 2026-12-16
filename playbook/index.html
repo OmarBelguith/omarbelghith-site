@@ -1,42 +1,40 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Playbook — Omar Belghith</title><meta name="description" content="How I deploy AI inside a company.">
+<title>Playbook — Omar Belghith</title><meta name="description" content="How I deploy AI inside a real company: listen, permissions, ship small, fix in order.">
+<meta property="og:title" content="Playbook — Omar Belghith"><meta property="og:description" content="How I deploy AI inside a real company: listen, permissions, ship small, fix in order."><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23ff6b1a'/><text x='50' y='72' font-size='64' font-family='monospace' font-weight='bold' text-anchor='middle'>O</text></svg>">
 <link rel="stylesheet" href="../assets/style.css"></head><body>
-<header><div class="wrap"><nav>
-<a class="brand" href="../">Omar Belghith</a>
-<a href="../work/">Work</a><a href="../playbook/">Playbook</a>
-<a href="../writing/">Writing</a><a href="../about/">About / CV</a>
-<a href="https://github.com/OmarBelguith">GitHub</a>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="brand" href="../"><span class="mark">OB</span> Omar Belghith <span class="ar" lang="ar" dir="rtl">عمر</span></a>
+<button class="burger" aria-expanded="false" aria-label="Menu">MENU</button>
+<div class="navlinks"><a href="../work/">Work</a><a href="../playbook/" aria-current="page">Playbook</a><a href="../writing/">Writing</a><a href="../about/">About / CV</a><a href="https://github.com/OmarBelguith">GitHub ↗</a></div>
 </nav></div></header>
-<main><div class="wrap">
-<h1>Playbook</h1><p class="lede">How I'd deploy an AI system inside a real company. The model is the least of my worries.</p>
-<h2>Week 1 — listen, then measure</h2><ul>
-<li>Shadow the team. Not a survey, actual shadowing.</li>
-<li>Collect 100 real questions in their words, dialect included. That becomes the eval set.</li>
-<li>Without that set, every later claim is guessing.</li></ul>
-<h2>Week 2 — permissions and data</h2><ul>
-<li>Which documents exist, who may see what, where data is allowed to live.</li>
-<li>Access control before search. Forbidden documents are never scored.</li>
-<li>This decides the architecture, not the other way round.</li></ul>
-<h2>Week 3 — ship small</h2><ul>
-<li>10 users, not 1,000.</li>
-<li>Measure answers, refusals, escalations, and whether people come back a second time.</li>
-<li>That last number tells you the truth.</li></ul>
-<h2>Week 4 — fix in order</h2><ul>
-<li>What the evals found, then what users found.</li>
-<li>Write failures down instead of tuning them away.</li>
-<li>Expand only when the numbers hold.</li></ul>
-<h2>Questions I ask every vendor</h2><ul>
-<li>Show me your refusal accuracy, not just your answer accuracy.</li>
-<li>How do you test Arabic: formal, dialect, or translated English?</li>
-<li>What happens when the user asks for a document they may not see, in another language?</li>
-<li>What does one successful task cost, all-in?</li></ul>
-<p class="muted">Full checklists and templates land in the fde-playbook repo, in progress.</p>
+<main id="main">
+<div class="wrap">
+<p class="kicker" style="margin-top:44px">Route chart · customer site</p>
+<h1 class="page">The <span class="outline">playbook</span></h1>
+<p class="page-lede">How I&rsquo;d deploy an AI system inside a real company. The model is the least of my worries.</p>
+<section><div class="weeks reveal">
+<div class="week"><div class="wn">W1</div><h3>Listen, then measure</h3><ul><li>Shadow the team. Not a survey — actual shadowing.</li><li>Collect 100 real questions in their words, dialect included.</li><li>That becomes the eval set. Without it, every claim is guessing.</li></ul></div>
+<div class="week"><div class="wn">W2</div><h3>Permissions &amp; data</h3><ul><li>Which documents exist, who may see what, where data may live.</li><li>Access control before search. Forbidden docs are never scored.</li><li>This decides the architecture — not the other way round.</li></ul></div>
+<div class="week"><div class="wn">W3</div><h3>Ship small</h3><ul><li>10 users, not 1,000.</li><li>Measure answers, refusals, escalations.</li><li>And whether people come back a second time. That number tells the truth.</li></ul></div>
+<div class="week"><div class="wn">W4</div><h3>Fix in order</h3><ul><li>What the evals found, then what users found.</li><li>Write failures down instead of tuning them away.</li><li>Expand only when the numbers hold.</li></ul></div>
+</div></section>
+<section class="reveal"><div class="sec-head"><span class="no">§</span><h2>Questions I ask every vendor</h2><span class="ar" lang="ar">أسئلة</span></div>
+<ul class="proof">
+<li><div><b>Show me your refusal accuracy</b><p>Not just answer accuracy. Knowing when to shut up is half the product.</p></div></li>
+<li><div><b>How do you test Arabic?</b><p>Formal, dialect, or translated English? Three different products hide behind one claim.</p></div></li>
+<li><div><b>Forbidden document, another language?</b><p>What happens when a user asks for HR-only content in Arabic? If you haven&rsquo;t tested it, it leaks.</p></div></li>
+<li><div><b>Cost per successful task?</b><p>All-in: model, retrieval, retries, human escalation. That&rsquo;s the number finance will ask for.</p></div></li>
+</ul><p class="muted">Full checklists and templates land in the fde-playbook repo, in progress.</p></section>
 </div></main>
-<footer><div class="wrap">Omar Belghith · Hamburg / Munich · Arabic, French, English, German ·
-<a href="https://github.com/OmarBelguith">GitHub</a> ·
-<a href="https://x.com/omarbelghith2">X</a> ·
-<a href="https://www.linkedin.com/in/omar-belguith-profile">LinkedIn</a><br>
-Built in public. Measure first, claim second.</div></footer>
+<footer><div class="wrap">
+<div class="foot-mega"><a href="https://www.linkedin.com/in/omar-belguith-profile">Let&rsquo;s deploy<br>something real →</a></div>
+<div class="foot-row"><span>Hamburg / Munich</span><span lang="ar">العربية</span><span>Français</span><span>English</span><span>Deutsch</span>
+<a href="https://github.com/OmarBelguith">GitHub</a><a href="https://www.linkedin.com/in/omar-belguith-profile">LinkedIn</a><a href="https://x.com/omarbelguith2">X</a></div>
+<p class="muted" style="margin-top:22px;font-size:14px">Built in public. Measure first, claim second. No trackers, no cookies, static HTML.</p>
+</div></footer>
+<script src="../assets/app.js" defer></script>
 </body></html>

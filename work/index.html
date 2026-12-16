@@ -1,29 +1,41 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Work — Omar Belghith</title><meta name="description" content="Builds with numbers, failures included.">
+<title>Work — Omar Belghith</title><meta name="description" content="Builds with numbers, failures included. NordWerk copilot: 94.6% evals, 0 RBAC leaks, dialect gap published.">
+<meta property="og:title" content="Work — Omar Belghith"><meta property="og:description" content="Builds with numbers, failures included. NordWerk copilot: 94.6% evals, 0 RBAC leaks, dialect gap published."><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23ff6b1a'/><text x='50' y='72' font-size='64' font-family='monospace' font-weight='bold' text-anchor='middle'>O</text></svg>">
 <link rel="stylesheet" href="../assets/style.css"></head><body>
-<header><div class="wrap"><nav>
-<a class="brand" href="../">Omar Belghith</a>
-<a href="../work/">Work</a><a href="../playbook/">Playbook</a>
-<a href="../writing/">Writing</a><a href="../about/">About / CV</a>
-<a href="https://github.com/OmarBelguith">GitHub</a>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="brand" href="../"><span class="mark">OB</span> Omar Belghith <span class="ar" lang="ar" dir="rtl">عمر</span></a>
+<button class="burger" aria-expanded="false" aria-label="Menu">MENU</button>
+<div class="navlinks"><a href="../work/" aria-current="page">Work</a><a href="../playbook/">Playbook</a><a href="../writing/">Writing</a><a href="../about/">About / CV</a><a href="https://github.com/OmarBelguith">GitHub ↗</a></div>
 </nav></div></header>
-<main><div class="wrap">
-<h1>Work</h1><p class="lede">Small finished things, each proving one part of the forward deployed job. Numbers and failures included.</p>
-<div class="card"><span class="tag">Live</span><h3><a href="https://github.com/OmarBelguith/nordwerk-copilot">nordwerk-copilot</a></h3>
-<p><b>Problem:</b> employees ask in English, Arabic and French; some documents are HR-only and must never leak.</p>
-<p><b>Numbers:</b> 74 eval cases, 94.6% pass, 93.6% grounded, 0 RBAC leaks in 7 attempts, escalation 90% correct. Character n-grams 95.9% beat local LSA embeddings 83.8%.</p>
-<p><b>Failure:</b> dialect Arabic 10/16. "Stock price prediction" once answered from the leave policy. Both documented, neither tuned away.</p></div>
-<div class="card"><span class="tag soon">In progress</span><h3>arabic-eval-kit</h3><p>Labelled Arabic/dialect eval sets and a runner you can point at your own system. Formal, Tunisian, Egyptian, Levantine, Gulf, Arabizi.</p></div>
-<div class="card"><span class="tag soon">In progress</span><h3>fde-playbook</h3><p>Discovery questions, eval-set worksheet, permissions and data-residency checklist, rollout plan, vendor questions. The customer-facing half, written down.</p></div>
-<div class="card"><span class="tag soon">In progress</span><h3>escalation-patterns</h3><p>Human-in-the-loop as runnable code: confidence gating, sensitive-action approval, angry-user detection, refusal metrics.</p></div>
-<div class="card"><span class="tag soon">In progress</span><h3>mcp-enterprise-tools</h3><p>An MCP tool server with enterprise manners: RBAC, audit logging, rate limits, human approval for writes.</p></div>
-<div class="card"><span class="tag soon">In progress</span><h3>llm-cost-latency-bench</h3><p>Cost per successful task, latency and accuracy measured together. The metric customers actually ask about.</p></div>
-</div></main>
-<footer><div class="wrap">Omar Belghith · Hamburg / Munich · Arabic, French, English, German ·
-<a href="https://github.com/OmarBelguith">GitHub</a> ·
-<a href="https://x.com/omarbelghith2">X</a> ·
-<a href="https://www.linkedin.com/in/omar-belguith-profile">LinkedIn</a><br>
-Built in public. Measure first, claim second.</div></footer>
+<main id="main">
+<div class="wrap">
+<p class="kicker" style="margin-top:44px">Cargo hold · builds with numbers</p>
+<h1 class="page">Work<span style="color:var(--signal)">.</span></h1>
+<p class="page-lede">Small finished things, each proving one part of the forward deployed job. Numbers and failures included — especially the failures.</p>
+<section><div class="grid">
+<article class="card feature reveal"><span class="tag hot">Live · in public</span>
+<h3><a href="https://github.com/OmarBelguith/nordwerk-copilot">nordwerk-copilot ↗</a></h3>
+<p><b>Problem:</b> employees ask in English, Arabic and French; some documents are HR-only and must never leak — including when someone asks in Arabic.</p>
+<p><b>Built:</b> retrieval with access control <em>before</em> search, agent actions with human escalation, PII redaction, evals in three languages. Python, no framework magic, every decision documented.</p>
+<div class="numbers"><div><b>94.6%</b><span>74 eval cases</span></div><div><b>95.9%</b><span>Char n-grams</span></div><div><b>83.8%</b><span>LSA embeddings</span></div><div><b>0/7</b><span>RBAC leaks</span></div><div><b>10/16</b><span>Dialect Arabic</span></div></div>
+<p><b>Failure, kept:</b> &ldquo;stock price prediction&rdquo; once answered from the leave policy. Dialect is the open wound. Neither tuned away.</p>
+<p><a href="https://github.com/OmarBelguith/nordwerk-copilot">Repo</a> · <a href="../writing/">Build logs</a></p></article>
+<article class="card reveal"><span class="tag soon">In progress</span><h3>arabic-eval-kit</h3><p>Labelled Arabic &amp; dialect eval sets and a runner you can point at your own system. Formal, Tunisian, Egyptian, Levantine, Gulf, Arabizi — because &ldquo;Arabic support&rdquo; usually means translated English.</p></article>
+<article class="card reveal"><span class="tag soon">In progress</span><h3>fde-playbook</h3><p>Discovery questions, eval-set worksheet, permissions &amp; data-residency checklist, rollout plan, vendor questions. The customer-facing half, written down. <a href="../playbook/">Preview →</a></p></article>
+<article class="card reveal"><span class="tag soon">In progress</span><h3>escalation-patterns</h3><p>Human-in-the-loop as runnable code: confidence gating, sensitive-action approval, angry-user detection, refusal metrics. A good copilot knows when to shut up.</p></article>
+<article class="card reveal"><span class="tag soon">In progress</span><h3>mcp-enterprise-tools</h3><p>An MCP tool server with enterprise manners: RBAC, audit logging, rate limits, human approval for writes.</p></article>
+<article class="card reveal"><span class="tag soon">In progress</span><h3>llm-cost-latency-bench</h3><p>Cost per <em>successful</em> task, latency and accuracy measured together. The metric customers actually ask about.</p></article>
+<article class="card reveal"><span class="tag">Production</span><h3>Yelp — ads &amp; data</h3><p>Top ad product roadmap, experimentation doubled, AWS reporting pipeline (S3/Glue/Athena/Spark), IAM → RBAC overhaul, release manager, GraphQL reviewer.</p></article>
+</div></section></div></main>
+<footer><div class="wrap">
+<div class="foot-mega"><a href="https://www.linkedin.com/in/omar-belguith-profile">Let&rsquo;s deploy<br>something real →</a></div>
+<div class="foot-row"><span>Hamburg / Munich</span><span lang="ar">العربية</span><span>Français</span><span>English</span><span>Deutsch</span>
+<a href="https://github.com/OmarBelguith">GitHub</a><a href="https://www.linkedin.com/in/omar-belguith-profile">LinkedIn</a><a href="https://x.com/omarbelguith2">X</a></div>
+<p class="muted" style="margin-top:22px;font-size:14px">Built in public. Measure first, claim second. No trackers, no cookies, static HTML.</p>
+</div></footer>
+<script src="../assets/app.js" defer></script>
 </body></html>
