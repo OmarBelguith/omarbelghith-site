@@ -37,7 +37,7 @@ h1.mega .dot{color:var(--signal);-webkit-text-stroke:0}
 .btn.solid:hover{box-shadow:4px 4px 0 var(--elbe)}
 /* manifest card */
 .manifest{border:1px solid var(--line);background:linear-gradient(160deg,#0e161b,#090f13);padding:22px;position:relative}
-.manifest::before{content:"MANIFEST / 53.55°N 9.99°E";position:absolute;top:-10px;left:16px;background:var(--ink);padding:0 8px;font:700 11px var(--mono);letter-spacing:.14em;color:var(--signal)}
+.manifest::before{content:"AT A GLANCE";position:absolute;top:-10px;left:16px;background:var(--ink);padding:0 8px;font:700 11px var(--mono);letter-spacing:.14em;color:var(--signal)}
 .manifest dl{margin:6px 0 0;display:grid;grid-template-columns:auto 1fr;gap:9px 18px;font-size:15px}
 .manifest dt{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);padding-top:4px}
 .manifest dd{margin:0}
@@ -175,3 +175,24 @@ footer{margin-top:90px;border-top:2px solid var(--paper);padding:44px 0 54px}
 .decision p{color:#cfc9ba;margin:0}
 .outcome{font-size:clamp(34px,5.4vw,64px);line-height:1.05;font-weight:900;letter-spacing:-.03em;margin:16px 0}
 .outcome em{color:var(--signal);font-style:normal}
+
+/* audience paths + services */
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:820px){.paths{grid-template-columns:1fr}}
+.path{border:1px solid var(--line);padding:30px;background:linear-gradient(165deg,rgba(255,107,26,.07),transparent 55%)}
+.path.client{background:linear-gradient(165deg,rgba(45,212,191,.07),transparent 55%)}
+.path h3{font-size:28px;margin:6px 0 12px;line-height:1.15}
+.path ul{padding-left:20px;color:#cfc9ba}.path li{margin:8px 0}
+.path .who{font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--signal)}
+.path.client .who{color:var(--elbe)}
+.stackline{font:600 13px var(--mono);letter-spacing:.04em;color:var(--dim);margin-top:20px;line-height:2}
+.stackline b{color:var(--elbe);font-weight:700}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+@media(max-width:820px){.svc{grid-template-columns:1fr}}
+.svc .card h3{font-size:23px}
+.svc .outcome-line{color:var(--amber);font-weight:700}
+.snapshot{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);margin:28px 0}
+@media(max-width:820px){.snapshot{grid-template-columns:1fr 1fr}}
+.snapshot div{padding:20px;border-right:1px solid var(--line)}
+.snapshot b{display:block;font-size:20px}.snapshot span{color:var(--dim);font-size:13px;font-family:var(--mono);letter-spacing:.06em;text-transform:uppercase}
+@media print{header,footer,.burger,.cta{display:none!important}body{background:#fff;color:#000}.wrap{max-width:100%}}
