@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Work — Omar Belghith</title><meta name="description" content="Yelp case studies: experimentation doubled, AWS single source of truth, IAM RBAC overhaul — plus NordWerk copilot evals and a public project roadmap.">
-<meta property="og:title" content="Work — Omar Belghith"><meta property="og:description" content="Yelp case studies: experimentation doubled, AWS single source of truth, IAM RBAC overhaul — plus NordWerk copilot evals and a public project roadmap."><meta property="og:type" content="website">
+<title>Work — Omar Belghith</title><meta name="description" content="Yelp case studies: a core ad system migration at 100% of traffic and tools built with Customer Success — plus AI builds with published evals and a public project roadmap.">
+<meta property="og:title" content="Work — Omar Belghith"><meta property="og:description" content="Yelp case studies: a core ad system migration at 100% of traffic and tools built with Customer Success — plus AI builds with published evals and a public project roadmap."><meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23ff6b1a'/><text x='50' y='72' font-size='64' font-family='monospace' font-weight='bold' text-anchor='middle'>O</text></svg>">
 <link rel="stylesheet" href="../assets/style.css"></head><body>
 <a class="skip" href="#main">Skip to content</a>
@@ -18,7 +18,7 @@
 <div class="cta"><a class="btn solid" href="../cv/">CV ↓</a><a class="btn" href="mailto:omar.belghith96@gmail.com?subject=Intro%20call%20—%20AI%20deployment">Book an intro call</a><a class="btn" href="#projects">Project index ↓</a></div>
 
 <div class="tl" aria-label="Career timeline">
-<div><span class="yr">2022—</span><p><b>Yelp</b> · Advertising platform &amp; data systems. Top ad product, experimentation, pipelines, IAM.</p></div>
+<div><span class="yr">2022—</span><p><b>Yelp</b> · Advertising platform &amp; data systems. Ten projects led spec to launch, core ad system migration, tools with Customer Success.</p></div>
 <div><span class="yr">2021</span><p><b>Introdus</b> · Led Angular.js → Angular migration of a customer web app.</p></div>
 <div><span class="yr">2019—21</span><p><b>Rebootkamp / GIZ &amp; USAID</b> · Ran AWS re/Start, cohorts of 20–40, KPI &amp; funder reporting.</p></div>
 <div><span class="yr">2017—19</span><p><b>OpenReq · It-matched · GoMyCode</b> · EU Horizon 2020 NLP, APIs at scale, teaching full-stack.</p></div>
@@ -27,56 +27,31 @@
 <section aria-label="Yelp case studies">
 <div class="sec-head"><span class="no">01</span><h2>Yelp — the production years</h2><span class="ar">2022 — present</span></div>
 
-<article class="case reveal" id="yelp-experimentation">
-<div class="case-head"><span class="case-no">01</span><div><p class="org">Yelp · Top ad product · Roadmap lead</p>
-<h2>“I think” became “let&rsquo;s test it Thursday.”</h2></div></div>
+<article class="case reveal" id="yelp-migration">
+<div class="case-head"><span class="case-no">01</span><div><p class="org">Yelp · Ads platform · Project lead</p>
+<h2>Migrate it, ramp it, check every step.</h2></div></div>
 <div class="case-body"><div class="case-grid"><div>
-<h4>The problem</h4><p>Running an experiment on the ad product was painful enough that people didn&rsquo;t. Decisions were made by whoever argued best in the meeting — on Yelp&rsquo;s top ad product, connecting large-scale businesses with millions of users.</p>
-<h4>My role</h4><p>Led the engineering roadmap: new features, migrations, architectural improvements. Prioritised by measurable value with product and business stakeholders, mentored engineers, led project teams.</p>
-<h4>What changed</h4><p>Experimentation stopped being a special occasion. A/B tests ran, results were analysed, and ad performance decisions — including click-through optimisation — came from measurements instead of opinions.</p>
-<div class="diagram" aria-label="Experimentation rate doubled diagram"><div class="bars">
-<div class="bar-row"><span>Before</span><div class="track"><div class="fill" style="width:50%"></div></div><span>1×</span></div>
-<div class="bar-row"><span>After</span><div class="track"><div class="fill hot" style="width:100%"></div></div><span>2×</span></div></div>
-<p style="margin:8px 0 0;color:var(--dim)">Experimentation rate, relative. The meetings changed more than the number.</p></div>
+<h4>The problem</h4><p>A premium ad product ran outside Yelp&rsquo;s core ad system. Moving it in meant changing how live campaigns are served, without disturbing advertisers.</p>
+<h4>What I did</h4><p>Led the migration from a written spec, then drove the rollout step by step to 100% of traffic, checking that campaigns kept serving and billing correctly at each step.</p>
 </div><div>
-<div class="bignum"><b><em>2×</em></b><span>experimentation rate on Yelp&rsquo;s top ad product</span></div>
-<div class="bignum"><b>Millions</b><span>of users on full-stack features I built (React, Python)</span></div>
-<div class="chips"><span class="chip">A/B experimentation</span><span class="chip">React</span><span class="chip">Python</span><span class="chip">Roadmap</span></div>
+<div class="bignum"><b><em>100%</em></b><span>of traffic on the core ad system after a staged rollout</span></div>
+<div class="bignum"><b>10</b><span>ads projects led end to end, each from a written spec to launch</span></div>
+<div class="chips"><span class="chip">Migration</span><span class="chip">Staged rollout</span><span class="chip">Python</span><span class="chip">Spark</span><span class="chip">Cassandra</span></div>
 </div></div>
-<p class="fde"><b>Lesson you can apply:</b> if running an experiment is painful, people won&rsquo;t — whatever the tool is, AI included. Lower the cost of testing until &ldquo;let&rsquo;s test it&rdquo; is the easiest sentence in the room, and decisions upgrade themselves. <b>Why this is FDE work:</b> ambiguous customer problem, stakeholders who disagree, success defined as a measured outcome — then the discipline to keep measuring after launch. Exactly how an AI deployment should run.</p>
+<p class="fde"><b>Lesson you can apply:</b> wiring a new system into a system of record is where a wrong setting costs real money. Check the money path before every ramp step. <b>Why this is FDE work:</b> connecting an AI agent to an ERP or billing system is the same job.</p>
 </div></article>
 
-<article class="case reveal" id="yelp-pipeline">
-<div class="case-head"><span class="case-no">02</span><div><p class="org">Yelp · Data systems · Builder</p>
-<h2>One pipeline everyone finally trusted.</h2></div></div>
+<article class="case reveal" id="yelp-customer-success">
+<div class="case-head"><span class="case-no">02</span><div><p class="org">Yelp · Ads tools · Built with Customer Success</p>
+<h2>The spec said links. The need was &ldquo;on my phone in five seconds&rdquo;.</h2></div></div>
 <div class="case-body"><div class="case-grid"><div>
-<h4>The problem</h4><p>Ad reporting for third-party integrations needs one version of the truth. When every integration computes its own numbers, accuracy arguments replace decisions.</p>
-<h4>What I built</h4><p>Designed and built the centralised ad reporting pipeline on AWS — S3, Glue, Athena, Apache Spark — creating a single source of truth for third-party data integrations and improving data accuracy.</p>
-<div class="diagram" aria-label="Pipeline architecture"><div class="flow">
-<span class="node">Ad data</span><span class="arrow">→</span><span class="node">S3</span><span class="arrow">→</span><span class="node">Glue</span><span class="arrow">→</span><span class="node hot">Spark</span><span class="arrow">→</span><span class="node">Athena</span><span class="arrow">→</span><span class="node hot">Single source of truth</span>
-</div><p style="margin:12px 0 0;color:var(--dim)">Third-party integrations read one trusted reporting layer — not five opinions.</p></div>
+<h4>The problem</h4><p>The Customer Success team that launches advertiser campaigns couldn&rsquo;t preview ads on iPhones, because app links didn&rsquo;t open. Bulk edits also silently reset campaign targeting.</p>
+<h4>What I did</h4><p>Tested and shipped phone previews with one QR code per ad placement, made bulk edits keep fields that weren&rsquo;t changed, explained the change to the team in plain language, and held the rollout until they picked the date.</p>
 </div><div>
-<div class="bignum"><b><em>1</em> truth</b><span>centralised reporting for third-party integrations</span></div>
-<div class="chips"><span class="chip">AWS S3</span><span class="chip">Glue</span><span class="chip">Athena</span><span class="chip">Spark</span><span class="chip">ETL</span></div>
+<div class="bignum"><b>Daily</b><span>use of the previews by the Customer Success team</span></div>
+<div class="chips"><span class="chip">Customer discovery</span><span class="chip">Admin tools</span><span class="chip">Rollout</span><span class="chip">Docs</span></div>
 </div></div>
-<p class="fde"><b>Lesson you can apply:</b> before adding a model, agree one trusted data contract. Most &ldquo;AI accuracy&rdquo; fights are actually five teams computing five truths. <b>Why this is FDE work:</b> enterprise AI fails on data nobody trusts. I have built the unglamorous layer underneath — ingestion, transformation, a reporting contract other systems depend on.</p>
-</div></article>
-
-<article class="case reveal" id="yelp-security">
-<div class="case-head"><span class="case-no">03</span><div><p class="org">Yelp · Security &amp; platform · Owner</p>
-<h2>Permissions are a product feature.</h2></div></div>
-<div class="case-body"><div class="case-grid"><div>
-<h4>The problem</h4><p>Cloud permissions accrete. Over time nobody can say who can access what, or why — until an audit or an incident asks.</p>
-<h4>What I did</h4><p>Overhauled AWS IAM permissions into role-based access control with STS, strengthening security and operational efficiency. In parallel: release manager for Yelp&rsquo;s original monolith, and GraphQL reviewer/deputy upholding API best practices and query efficiency.</p>
-<div class="diagram" aria-label="Access control model"><div class="flow">
-<span class="node">Identity</span><span class="arrow">→</span><span class="node hot">Role</span><span class="arrow">→</span><span class="node">STS session</span><span class="arrow">→</span><span class="node">Scoped access</span>
-</div><p style="margin:12px 0 0;color:var(--dim)">Access by role, temporary credentials, least privilege — the same instinct now runs before search in my copilot.</p></div>
-</div><div>
-<div class="bignum"><b>RBAC</b><span>IAM overhaul with STS — security and operations both improved</span></div>
-<div class="bignum"><b>Release<br>manager</b><span>for the original monolith; GraphQL reviewer/deputy</span></div>
-<div class="chips"><span class="chip">IAM / STS</span><span class="chip">RBAC</span><span class="chip">GraphQL</span><span class="chip">Releases</span></div>
-</div></div>
-<p class="fde"><b>Lesson you can apply:</b> map access by role before you build features on top of it. Retrofitting permissions after launch is how deployments die in security review. <b>Why this is FDE work:</b> customers don&rsquo;t adopt AI they can&rsquo;t govern. Permissions, API contracts and safe releases decide whether a deployment survives its first security review.</p>
+<p class="fde"><b>Lesson you can apply:</b> the real need is often not the one in the spec. Watch how people use the tool, then build for that. <b>Why this is FDE work:</b> discovery, shipping and adoption, owned by one engineer.</p>
 </div></article>
 </section>
 
@@ -97,7 +72,7 @@
 <div class="chips"><span class="chip">Python</span><span class="chip">Retrieval</span><span class="chip">Evals</span><span class="chip">Escalation</span></div>
 <p style="margin-top:16px"><a href="https://github.com/OmarBelguith/nordwerk-copilot">Repo ↗</a> · <a href="../writing/">Build logs</a></p>
 </div></div>
-<p class="fde"><b>Lesson you can apply:</b> test in the language your users actually speak — dialect included — and put access control before retrieval, not after. Formal tests flatter; production doesn&rsquo;t. <b>Why this is FDE work:</b> the Yelp lessons, applied to LLMs — measure first, permissions before features, publish the failure, iterate on evidence.</p>
+<p class="fde"><b>Lesson you can apply:</b> test in the language your users actually speak — dialect included — and put access control before retrieval, not after. Formal tests flatter; production doesn&rsquo;t. <b>Why this is FDE work:</b> the Yelp lessons, applied to LLMs — read the evidence first, check the risky path before launch, publish the failure, iterate.</p>
 </div></article>
 <article class="case reveal" id="warenhaus">
 <div class="case-head"><span class="case-no">05</span><div><p class="org">Warenhaus support agent · Live · Open source · Fictional org, real patterns</p>
