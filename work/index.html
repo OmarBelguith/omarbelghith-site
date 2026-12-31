@@ -57,6 +57,38 @@
 
 <section aria-label="Public AI build">
 <div class="sec-head"><span class="no">02</span><h2>Now: AI, in public</h2><span class="ar">Proof, not claims</span></div>
+<article class="case reveal" id="order-desk">
+<div class="case-head"><span class="case-no">New</span><div><p class="org">Order desk agent · Open source · Odoo + SAP</p>
+<h2><a href="https://github.com/OmarBelguith/order-desk-agent" style="color:var(--paper)">Emailed orders into the ERP, and it has to earn the right to write &#8599;</a></h2></div></div>
+<div class="case-body"><div class="case-grid"><div>
+<h4>The problem</h4><p>Business customers still send purchase orders as PDFs, spreadsheets, crooked scans and two lines typed on a phone. Someone retypes each one into the ERP.</p>
+<h4>Built</h4><p>The model only copies the order into fields, exactly as printed, with personal data masked. Code matches customer and articles, checks every price against the agreed one, stock, credit, duplicates and sums, and checks that each value really stands in the document. Doubtful orders go to a person with a plain question. Orders go into Odoo with the responsible clerk&rsquo;s own key and are read back field by field. An SAP S/4HANA connector reads customers and articles from SAP&rsquo;s API sandbox.</p>
+<p><b>Trust is earned per customer:</b> in shadow mode the agent compares its order with the clerk&rsquo;s. Write access needs 20 compared orders with none of the confident ones wrong, and one reported mistake takes it away. <b>Read with care:</b> the orders are made up and the tests were written by the author.</p>
+</div><div>
+<div class="numbers" style="border:0;padding:0;margin:0">
+<div><b>22/22</b><span>Right, untouched</span></div><div><b>20/20</b><span>Asked, right reason</span></div>
+<div><b>0</b><span>Wrong, unnoticed</span></div><div><b>12/12</b><span>Misread scans stopped</span></div>
+<div><b>$0.0008</b><span>Per order</span></div></div>
+<div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Odoo</span><span class="chip">SAP OData</span><span class="chip">MCP</span><span class="chip">Evals</span></div>
+<p style="margin-top:16px"><a href="https://order-desk-agent.vercel.app"><b>Try the live demo &#8599;</b></a> · <a href="https://github.com/OmarBelguith/order-desk-agent">Code + results &#8599;</a></p>
+</div></div>
+<p class="fde"><b>Lesson you can apply:</b> let the model read and let code decide; give the agent the clerk&rsquo;s rights, not a service account; and make write access something it earns customer by customer. <b>Why this is FDE work:</b> it is shaped by what an enterprise security review asks, not by the demo.</p>
+</div></article>
+<article class="case reveal" id="tresen">
+<div class="case-head"><span class="case-no">New</span><div><p class="org">Tresen · Open source · Live demo</p>
+<h2><a href="https://tresen.vercel.app" style="color:var(--paper)">An AI front desk you can let answer, because code checks it &#8599;</a></h2></div></div>
+<div class="case-body"><div class="case-grid"><div>
+<h4>The problem</h4><p>Small service companies lose bookings when nobody answers the website. AI chat can answer, but it invents prices, calls taken times free and says &ldquo;you&rsquo;re booked&rdquo; without a booking.</p>
+<h4>Built</h4><p>The model proposes one move at a time. Code compares every number with the company&rsquo;s facts, makes it read the calendar before calling a time free, re-checks bookings under a lock, and writes confirmations itself. Draft mode until the team switches it live; handover to a person after three objections. Many companies per install with row-level security.</p>
+<p><b>Read with care:</b> the 40 simulated customers are too easy to show what the checks add, and no real company has used it yet.</p>
+</div><div>
+<div class="numbers" style="border:0;padding:0;margin:0">
+<div><b>40/40</b><span>Simulated customers</span></div><div><b>$0.0004</b><span>Per conversation</span></div>
+<div><b>Live</b><span>US demo, no account</span></div></div>
+<div class="chips"><span class="chip">Python</span><span class="chip">Postgres RLS</span><span class="chip">Vercel</span><span class="chip">Evals</span></div>
+<p style="margin-top:16px"><a href="https://tresen.vercel.app"><b>Try the live demo &#8599;</b></a> · <a href="https://github.com/OmarBelguith/tresen">Code &#8599;</a></p>
+</div></div>
+</div></article>
 <article class="case reveal" id="nordwerk">
 <div class="case-head"><span class="case-no">04</span><div><p class="org">NordWerk copilot · Live · Open source</p>
 <h2><a href="https://github.com/OmarBelguith/nordwerk-copilot" style="color:var(--paper)">An enterprise copilot that can&rsquo;t leak what it never scored ↗</a></h2></div></div>
@@ -168,6 +200,9 @@
 <div class="sec-head"><span class="no">04</span><h2>Project index</h2><span class="ar">Live · Building · Next</span></div>
 <p class="muted" style="max-width:820px">One row per project, added as they ship. Status is honest: <b style="color:var(--elbe)">live</b> means you can click it, <b style="color:var(--amber)">building</b> means code exists in progress, <b>next</b> means scoped and queued.</p>
 <div class="grid" style="margin-top:24px">
+<article class="card reveal"><span class="tag hot">● Live</span><h3><a href="https://github.com/OmarBelguith/order-desk-agent">order-desk-agent &#8599;</a></h3><p>Emailed purchase orders into Odoo, SAP connector, shadow mode before write access. 44 test orders, 0 wrong unnoticed. <a href="https://order-desk-agent.vercel.app">Live demo &#8599;</a></p></article>
+<article class="card reveal"><span class="tag hot">● Live</span><h3><a href="https://github.com/OmarBelguith/tresen">tresen &#8599;</a></h3><p>Open-source AI front desk: chats, bookings, handover, code checks every price and time. <a href="https://tresen.vercel.app">Live demo &#8599;</a></p></article>
+<article class="card reveal"><span class="tag hot">● Merged</span><h3>Open-source fixes</h3><p><a href="https://github.com/deepset-ai/haystack-core-integrations/pull/4555">Haystack MCP #4555</a>, <a href="https://github.com/gptme/gptme/pull/7658">gptme #7658</a>, <a href="https://github.com/gptme/gptme/pull/7659">#7659</a>. Bug reports with fixes: <a href="https://github.com/openai/openai-agents-python/issues/7095">OpenAI Agents Python</a>, <a href="https://github.com/openai/openai-agents-js/issues/3201">JS</a>, <a href="https://github.com/anthropics/anthropic-sdk-python/issues/2225">Anthropic Python SDK</a>.</p></article>
 <article class="card reveal"><span class="tag hot">● Live</span><h3><a href="https://github.com/OmarBelguith/nordwerk-copilot">nordwerk-copilot ↗</a></h3><p>Enterprise support copilot: RBAC before retrieval, escalation, evals in three languages. 94.6%, 0/7 leaks, dialect gap published.</p></article>
 <article class="card reveal"><span class="tag hot">● Live</span><h3><a href="https://github.com/OmarBelguith/warenhaus-support-agent">warenhaus-support-agent ↗</a></h3><p>Retail support agent: identity before data, human-approved refunds, LLM intent layer behind code guardrails. 100/100 held-out (keywords: 32), 0 leaks. <a href="https://omarbelguith.github.io/warenhaus-support-agent/demo/">Live demo ↗</a></p></article>
 <article class="card reveal"><span class="tag hot">● Live</span><h3><a href="https://github.com/OmarBelguith/clinic-intake-agent">clinic-intake-agent &#8599;</a></h3><p>Clinic intake: red flags first, refusal boundaries in code, minimum data. 88.9% evals, 0 safety violations, paraphrase gap published.</p></article>
